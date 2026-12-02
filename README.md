@@ -53,20 +53,6 @@ I speak at open-source and developer conferences about Apache project incubation
 
 View my talks and speaker profile on [Sessionize](https://sessionize.com/shu-xin-pan/).
 
-## Open-Source Activity
-
-<a href="https://next.ossinsight.io/widgets/official/compose-user-dashboard-stats?user_id=10711694" target="_blank">
-  <picture>
-    <source
-      media="(prefers-color-scheme: dark)"
-      srcset="https://next.ossinsight.io/widgets/official/compose-user-dashboard-stats/thumbnail.png?user_id=10711694&image_size=auto&color_scheme=dark"
-    >
-    <img
-      alt="Open-source activity dashboard for Shuxin Pan"
-      src="https://next.ossinsight.io/widgets/official/compose-user-dashboard-stats/thumbnail.png?user_id=10711694&image_size=auto&color_scheme=light"
-    >
-  </picture>
-</a>
 
 ## Connect
 
